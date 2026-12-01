@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: If you use this software, please cite both the article and this code.
+type: software
+title: 'gbm.auto: automated boosted regression tree modelling and mapping suite'
+abstract: R package that automates delta log-normal boosted regression tree abundance prediction. It loops
+  through learning rate, tree complexity, and bag fraction, chooses the best model, simplifies it, and
+  outputs line, dot, and bar plots, predictions, a report, predicted abundance maps, and unrepresentativeness
+  surfaces. Built around the gbm functions in dismo, following Elith, Leathwick, and Hastie's 2008 working
+  guide.
+authors:
+- family-names: Dedman
+  given-names: Simon
+  orcid: https://orcid.org/0000-0002-9108-972X
+  affiliation: Florida International University
+repository-code: https://github.com/SimonDedman/gbm.auto
+url: https://cran.r-project.org/package=gbm.auto
+license: MIT
+keywords:
+- boosted regression trees
+- species distribution models
+- marine protected areas
+- spatial modelling
+- R
+preferred-citation:
+  type: article
+  title: 'Gbm.auto: A software tool to simplify spatial modelling and Marine Protected Area planning'
+  authors:
+  - family-names: Dedman
+    given-names: Simon
+    orcid: https://orcid.org/0000-0002-9108-972X
+  - family-names: Officer
+    given-names: Rick
+  - family-names: Clarke
+    given-names: Maurice
+  - family-names: Reid
+    given-names: David G.
+  - family-names: Brophy
+    given-names: Deirdre
+  journal: PLOS ONE
+  volume: 12
+  issue: 12
+  start: e0188955
+  year: 2017
+  doi: 10.1371/journal.pone.0188955
