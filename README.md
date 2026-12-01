@@ -9,6 +9,7 @@
 [![CRAN_Status_Badge](https://www.r-pkg.org/badges/version/gbm.auto)](https://cran.r-project.org/package=gbm.auto)
 [![CRAN RStudio mirror
 downloads](https://cranlogs.r-pkg.org/badges/gbm.auto)](https://cran.r-project.org/package=gbm.auto)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24733310.svg)](https://doi.org/10.5281/zenodo.24733310)
 <!-- badges: end -->
 <!-- badgeplacer(location = ".", status = "active", githubaccount = SimonDedman, githubrepo = gbm.auto, branch = master, name = "README.Rmd") -->
 

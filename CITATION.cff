@@ -1,6 +1,7 @@
 cff-version: 1.2.0
 message: If you use this software, please cite both the article and this code.
 type: software
+doi: 10.5281/zenodo.24733310
 title: 'gbm.auto: automated boosted regression tree modelling and mapping suite'
 abstract: R package that automates delta log-normal boosted regression tree abundance prediction. It loops
   through learning rate, tree complexity, and bag fraction, chooses the best model, simplifies it, and
